@@ -1,0 +1,551 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Daimon Studio | Barbería profesional en Acapulco</title>
+  <meta name="description" content="Barbería profesional en El Coloso, Acapulco. Horario de 10am a 8pm. Agenda tu cita por WhatsApp.">
+  <meta name="theme-color" content="#050505">
+
+  <link rel="icon" href="img/logo.png">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@500;600;700;800&family=Montserrat:wght@400;500;600;700&family=Playfair+Display:ital,wght@1,600;1,700;1,800;1,900&display=swap" rel="stylesheet">
+
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+  <!-- ===== FONDO GENERAL ===== -->
+  <div class="fondo-banners" aria-hidden="true"></div>
+
+  <!-- ===== NAVEGACIÓN ===== -->
+  <nav class="nav" id="nav" aria-label="Principal">
+    <div class="nav-in">
+      <a class="nav-marca" href="#inicio">
+        <img src="img/logo.png" alt="">
+        <span>Daimon Studio</span>
+      </a>
+
+      <button class="nav-toggle" id="navToggle" type="button" aria-label="Abrir menú" aria-expanded="false" aria-controls="navLinks">
+        <span></span><span></span><span></span>
+      </button>
+
+      <div class="nav-links" id="navLinks">
+        <a href="#inicio">Inicio</a>
+        <a href="#servicios">Servicios</a>
+        <a href="#cortes">Cortes</a>
+        <a href="#transferencia">Transferencia</a>
+        <a href="#instalaciones">Instalaciones</a>
+        <a href="#redes">Redes</a>
+        <a href="#ubicacion">Ubicación</a>
+        <button class="btn btn-fuego btn-sm" type="button" data-abrir="modalCita">Agendar cita</button>
+      </div>
+    </div>
+  </nav>
+
+  <!-- ===== INICIO ===== -->
+  <header class="hero" id="inicio">
+    <div class="seccion-banner" aria-hidden="true">
+      <img src="img/banner1.jpg" alt="">
+    </div>
+
+    <div class="contenedor hero-grid">
+
+      <div class="hero-logo">
+        <div class="logo-caja">
+          <img src="img/logo.png" alt="Logo Daimon Studio">
+        </div>
+      </div>
+
+      <div class="hero-info reveal">
+
+        <!-- Título de la marca -->
+        <div class="marca-titulo">
+          <span class="mt-sobre" aria-hidden="true">Barbería Profesional</span>
+          <h1 class="titulo-marca">
+            <span class="t-daimon">Daimon</span>
+            <span class="t-studio">Studio</span>
+          </h1>
+          <div class="t-adorno" aria-hidden="true">
+            <i></i>
+            <svg viewBox="0 0 24 24"><circle cx="6" cy="6" r="3"/><circle cx="6" cy="18" r="3"/><path d="M20 4L8.12 15.88M14.47 14.48L20 20M8.12 8.12L12 12"/></svg>
+            <i></i>
+          </div>
+        </div>
+
+        <p class="lema">Acapulco Guerrero México</p>
+
+        <div class="info-grid">
+          <div class="info-card">
+            <span class="info-ico">
+              <svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="10"/><path d="M12 6v6l4 2"/></svg>
+            </span>
+            <span class="info-txt">
+              <small>Horario</small>
+              <strong>10:00 am – 8:00 pm</strong>
+              <em>Lunes a domingo</em>
+            </span>
+          </div>
+        </div>
+
+        <!-- Redes sociales en Inicio -->
+        <div class="hero-redes">
+          <p class="hero-redes-tit">Síguenos en redes</p>
+          <div class="hero-redes-fila">
+            <a class="hr ig" href="https://www.instagram.com/daimon_studio_/" target="_blank" rel="noopener" aria-label="Instagram">
+              <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2.2c3.2 0 3.6 0 4.8.1 3.3.1 4.8 1.7 4.9 4.9.1 1.3.1 1.6.1 4.8s0 3.6-.1 4.8c-.1 3.2-1.7 4.8-4.9 4.9-1.3.1-1.6.1-4.8.1s-3.6 0-4.8-.1c-3.3-.1-4.8-1.7-4.9-4.9C2.2 15.6 2.2 15.2 2.2 12s0-3.6.1-4.8C2.4 3.9 4 2.4 7.2 2.3 8.4 2.2 8.8 2.2 12 2.2zM12 0C8.7 0 8.3 0 7.1.1 2.7.3.3 2.7.1 7.1 0 8.3 0 8.7 0 12s0 3.7.1 4.9c.2 4.4 2.6 6.8 7 7C8.3 24 8.7 24 12 24s3.7 0 4.9-.1c4.4-.2 6.8-2.6 7-7 .1-1.2.1-1.6.1-4.9s0-3.7-.1-4.9c-.2-4.4-2.6-6.8-7-7C15.7 0 15.3 0 12 0zm0 5.8a6.2 6.2 0 100 12.4 6.2 6.2 0 000-12.4zM12 16a4 4 0 110-8 4 4 0 010 8zm6.4-11.8a1.4 1.4 0 100 2.9 1.4 1.4 0 000-2.9z"/></svg>
+              <span>Instagram</span>
+            </a>
+            <a class="hr fb" href="https://www.facebook.com/Daimonstudio/" target="_blank" rel="noopener" aria-label="Facebook">
+              <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M24 12.07C24 5.4 18.63 0 12 0S0 5.4 0 12.07C0 18.1 4.39 23.1 10.13 24v-8.44H7.08v-3.49h3.05V9.41c0-3.02 1.79-4.69 4.53-4.69 1.31 0 2.69.24 2.69.24v2.97h-1.51c-1.49 0-1.96.93-1.96 1.88v2.26h3.33l-.53 3.49h-2.8V24C19.61 23.1 24 18.1 24 12.07z"/></svg>
+              <span>Facebook</span>
+            </a>
+            <a class="hr wa" href="https://wa.me/527442965157" target="_blank" rel="noopener" aria-label="WhatsApp">
+              <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 21.8c-1.6 0-3.2-.4-4.6-1.3l-.3-.2-3.4.9.9-3.3-.2-.3A9.8 9.8 0 012.2 12c0-5.4 4.4-9.8 9.8-9.8 2.6 0 5.1 1 6.9 2.9a9.7 9.7 0 012.9 6.9c0 5.4-4.4 9.8-9.8 9.8zM20.5 3.5A11.8 11.8 0 0012 0 11.9 11.9 0 001.7 17.8L0 24l6.4-1.7A11.9 11.9 0 0012 23.8c6.6 0 11.9-5.3 11.9-11.9 0-3.2-1.2-6.2-3.4-8.4zM17.5 14.4c-.3-.1-1.7-.8-2-.9-.3-.1-.5-.1-.7.1-.2.3-.8.9-.9 1.1-.2.2-.3.2-.6.1-.3-.1-1.2-.4-2.3-1.4-.8-.8-1.4-1.7-1.6-2-.2-.3 0-.5.1-.6l.4-.5c.1-.1.2-.3.3-.5.1-.2 0-.4 0-.5-.1-.1-.7-1.6-.9-2.2-.2-.6-.5-.5-.7-.5h-.6c-.2 0-.5.1-.8.4-.3.3-1 1-1 2.4s1 2.8 1.2 3c.1.2 2 3.1 4.9 4.3.7.3 1.2.5 1.6.6.7.2 1.3.2 1.8.1.5-.1 1.7-.7 1.9-1.4.2-.7.2-1.2.2-1.4-.1-.1-.3-.2-.6-.3z"/></svg>
+              <span>WhatsApp</span>
+            </a>
+          </div>
+        </div>
+
+        <div class="hero-acciones">
+          <button class="btn btn-fuego" type="button" data-abrir="modalCita">Agendar cita</button>
+          <a class="btn btn-ghost"
+            href="https://search.google.com/local/writereview?placeid=ChIJryyrUQBZyoURt1PXRg-uS3I"
+            target="_blank"
+            rel="noopener noreferrer">Dejar Reseña</a>
+        </div>
+
+      </div>
+    </div>
+  </header>
+
+  <main>
+
+    <!-- ===== SERVICIOS (ordenados de menor a mayor precio) ===== -->
+    <section class="seccion" id="servicios">
+      <div class="seccion-banner" aria-hidden="true">
+        <img src="img/banner5.jpg" alt="">
+      </div>
+
+      <div class="contenedor">
+        <h2 class="titulo-sec reveal">Nuestros <em>servicios</em></h2>
+        <p class="sub-sec reveal">Cortes y cuidado personal con acabado profesional.</p>
+
+        <div class="grid grid-serv">
+          <article class="card reveal">
+            <div class="ico">
+              <svg viewBox="0 0 24 24"><path d="M4 17L17 4l3 3L7 20z"/><path d="M14 7l3 3"/></svg>
+            </div>
+            <h3>Afeitado</h3>
+            <p>Perfilado y arreglo con navaja.</p>
+            <span class="precio">$150 MXN</span>
+          </article>
+
+          <article class="card reveal">
+            <div class="ico">
+              <svg viewBox="0 0 24 24"><circle cx="6" cy="6" r="3"/><circle cx="6" cy="18" r="3"/><path d="M20 4L8.12 15.88M14.47 14.48L20 20M8.12 8.12L12 12"/></svg>
+            </div>
+            <h3>Corte</h3>
+            <p>Clásico, degradado o a tu estilo.</p>
+            <span class="precio">$200 MXN</span>
+          </article>
+
+          <article class="card reveal">
+            <div class="ico">
+              <svg viewBox="0 0 24 24"><path d="M12 3l1.9 5.1L19 10l-5.1 1.9L12 17l-1.9-5.1L5 10l5.1-1.9z"/><path d="M19 15l.9 2.1L22 18l-2.1.9L19 21l-.9-2.1L16 18l2.1-.9z"/></svg>
+            </div>
+            <h3>Tratamientos</h3>
+            <p>Cuidado e hidratación para tu cabello y piel.</p>
+            <span class="precio">$250 MXN</span>
+          </article>
+
+          <article class="card reveal">
+            <div class="ico">
+              <svg viewBox="0 0 24 24"><path d="M2 8l4 3 6-7 6 7 4-3-2 11H4z"/></svg>
+            </div>
+            <h3>Servicio VIP</h3>
+            <p>La experiencia completa, de principio a fin.</p>
+            <span class="precio">$300 MXN</span>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== CORTES (galería) ===== -->
+    <section class="seccion" id="cortes">
+      <div class="seccion-banner" aria-hidden="true">
+        <img src="img/banner3.jpg" alt="">
+      </div>
+
+      <div class="contenedor">
+        <h2 class="titulo-sec reveal">Cortes y <em>diseños</em></h2>
+        <p class="sub-sec reveal">Toca una foto para verla en grande.</p>
+
+        <div class="grid grid-gal" id="galeriaCortes">
+          <figure class="gal-item reveal" role="button" tabindex="0" aria-label="Ampliar Corte 1" data-lightbox>
+            <img src="img/corte1.png" alt="Corte 1" loading="lazy">
+            <figcaption>Corte 1</figcaption>
+          </figure>
+          <figure class="gal-item reveal" role="button" tabindex="0" aria-label="Ampliar Corte 2" data-lightbox>
+            <img src="img/corte2.png" alt="Corte 2" loading="lazy">
+            <figcaption>Corte 2</figcaption>
+          </figure>
+          <figure class="gal-item reveal" role="button" tabindex="0" aria-label="Ampliar Corte 3" data-lightbox>
+            <img src="img/corte3.png" alt="Corte 3" loading="lazy">
+            <figcaption>Corte 3</figcaption>
+          </figure>
+          <figure class="gal-item reveal" role="button" tabindex="0" aria-label="Ampliar Corte 4" data-lightbox>
+            <img src="img/corte4.png" alt="Corte 4" loading="lazy">
+            <figcaption>Corte 4</figcaption>
+          </figure>
+          <figure class="gal-item reveal" role="button" tabindex="0" aria-label="Ampliar Corte 5" data-lightbox>
+            <img src="img/corte5.png" alt="Corte 5" loading="lazy">
+            <figcaption>Corte 5</figcaption>
+          </figure>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== TRANSFERENCIA ===== -->
+    <section class="seccion" id="transferencia">
+      <div class="seccion-banner" aria-hidden="true">
+        <img src="img/banner6.jpg" alt="">
+      </div>
+
+      <div class="contenedor">
+        <h2 class="titulo-sec reveal">Realiza tu <em>transferencia</em></h2>
+        <p class="sub-sec reveal">Transfiere el 50% del servicio para confirmar tu cita. Toca “Copiar” en cada dato y pégalo en tu app del banco.</p>
+
+        <div class="duo">
+
+          <!-- Pasos -->
+          <div class="panel reveal">
+            <h3>Aparta tu cita</h3>
+            <p>Sigue estos pasos para dejar tu horario asegurado.</p>
+
+            <ul class="lista-check">
+              <li><span><strong>Agenda tu cita</strong> y envíanos el mensaje para confirmar que tu fecha y hora están disponibles.</span></li>
+              <li><span><strong>Transfiere el 50%</strong> del servicio con los datos que aparecen al lado.</span></li>
+              <li><span><strong>Envía tu comprobante</strong> por WhatsApp para dejar tu cita confirmada.</span></li>
+            </ul>
+
+            <div class="resumen" id="resumenTransfer" hidden></div>
+
+            <div class="acciones">
+              <button class="btn btn-fuego" type="button" data-abrir="modalCita">Agendar cita</button>
+              <button class="btn btn-wa" type="button" id="btnYaTransferi">Ya transferí</button>
+            </div>
+          </div>
+
+          <!-- Datos para copiar -->
+          <div class="panel reveal">
+            <h3>Datos para transferir</h3>
+            <p>Cada botón copia solo el dato, listo para pegar en tu banco.</p>
+
+            <div class="datos-trans">
+              <div class="dato">
+                <div class="dato-info">
+                  <small>Banco</small>
+                  <strong id="dBanco"></strong>
+                </div>
+                <button class="copiar-uno" type="button" data-copiar-id="dBanco" aria-label="Copiar banco">Copiar</button>
+              </div>
+
+              <div class="dato">
+                <div class="dato-info">
+                  <small>Número de cuenta</small>
+                  <strong id="dCuenta"></strong>
+                </div>
+                <button class="copiar-uno" type="button" data-copiar-id="dCuenta" data-sin-espacios aria-label="Copiar número de cuenta">Copiar</button>
+              </div>
+
+              <div class="dato">
+                <div class="dato-info">
+                  <small>Titular</small>
+                  <strong id="dTitular"></strong>
+                </div>
+                <button class="copiar-uno" type="button" data-copiar-id="dTitular" aria-label="Copiar titular">Copiar</button>
+              </div>
+
+              <div class="dato">
+                <div class="dato-info">
+                  <small>Concepto</small>
+                  <strong id="dConcepto"></strong>
+                </div>
+                <button class="copiar-uno" type="button" data-copiar-id="dConcepto" aria-label="Copiar concepto">Copiar</button>
+              </div>
+            </div>
+
+            <p class="alerta">Cuando termines, toca <strong>“Ya transferí”</strong> y envía tu comprobante por WhatsApp.</p>
+          </div>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== INSTALACIONES (con carrusel) ===== -->
+    <section class="seccion" id="instalaciones">
+      <div class="seccion-banner" aria-hidden="true">
+        <img src="img/banner4.jpg" alt="">
+      </div>
+
+      <div class="contenedor">
+        <h2 class="titulo-sec reveal">Nuestras <em>instalaciones</em></h2>
+        <p class="sub-sec reveal">Un espacio cómodo, limpio y con buen ambiente.</p>
+
+        <div class="duo">
+          <div class="panel reveal">
+            <h3>Barbería con estilo</h3>
+            <p>Atiende tu cita en un lugar pensado para que te sientas a gusto desde que llegas.</p>
+            <ul class="lista-check">
+              <li>Sillones cómodos y ambiente con neón</li>
+              <li>Herramientas desinfectadas en cada servicio</li>
+              <li>Atención con cita, sin largas esperas</li>
+              <li>Simón Bolívar 106, El Coloso, Acapulco</li>
+            </ul>
+          </div>
+
+          <div class="carrusel reveal" id="carruselInst" aria-roledescription="carrusel" aria-label="Fotos de las instalaciones">
+            <div class="carrusel-pista" id="carPista">
+              <figure class="slide"><img src="img/instalacion1.jpg" alt="Instalaciones de Daimon Studio, foto 1"></figure>
+              <figure class="slide"><img src="img/instalacion2.png" alt="Instalaciones de Daimon Studio, foto 2" loading="lazy"></figure>
+              <figure class="slide"><img src="img/instalacion3.png" alt="Instalaciones de Daimon Studio, foto 3" loading="lazy"></figure>
+              <figure class="slide"><img src="img/instalacion4.png" alt="Instalaciones de Daimon Studio, foto 4" loading="lazy"></figure>
+            </div>
+
+            <button class="car-btn car-prev" id="carPrev" type="button" aria-label="Foto anterior">
+              <svg viewBox="0 0 24 24"><path d="M15 18l-6-6 6-6"/></svg>
+            </button>
+            <button class="car-btn car-next" id="carNext" type="button" aria-label="Foto siguiente">
+              <svg viewBox="0 0 24 24"><path d="M9 18l6-6-6-6"/></svg>
+            </button>
+
+            <div class="car-puntos" id="carPuntos" aria-hidden="true"></div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== REDES SOCIALES Y RESEÑAS (unidas) ===== -->
+    <section class="seccion" id="redes">
+      <div class="seccion-banner" aria-hidden="true">
+        <img src="img/banner5.jpg" alt="">
+      </div>
+
+      <div class="contenedor">
+        <h2 class="titulo-sec reveal">Redes y <em>reseñas</em></h2>
+        <p class="sub-sec reveal">Mira nuestros trabajos nuevos, reserva tu lugar y cuéntanos tu experiencia.</p>
+
+        <div class="redes-grid">
+          <a class="red-card ig reveal" href="https://www.instagram.com/daimon_studio_/" target="_blank" rel="noopener">
+            <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2.2c3.2 0 3.6 0 4.8.1 3.3.1 4.8 1.7 4.9 4.9.1 1.3.1 1.6.1 4.8s0 3.6-.1 4.8c-.1 3.2-1.7 4.8-4.9 4.9-1.3.1-1.6.1-4.8.1s-3.6 0-4.8-.1c-3.3-.1-4.8-1.7-4.9-4.9C2.2 15.6 2.2 15.2 2.2 12s0-3.6.1-4.8C2.4 3.9 4 2.4 7.2 2.3 8.4 2.2 8.8 2.2 12 2.2zM12 0C8.7 0 8.3 0 7.1.1 2.7.3.3 2.7.1 7.1 0 8.3 0 8.7 0 12s0 3.7.1 4.9c.2 4.4 2.6 6.8 7 7C8.3 24 8.7 24 12 24s3.7 0 4.9-.1c4.4-.2 6.8-2.6 7-7 .1-1.2.1-1.6.1-4.9s0-3.7-.1-4.9c-.2-4.4-2.6-6.8-7-7C15.7 0 15.3 0 12 0zm0 5.8a6.2 6.2 0 100 12.4 6.2 6.2 0 000-12.4zM12 16a4 4 0 110-8 4 4 0 010 8zm6.4-11.8a1.4 1.4 0 100 2.9 1.4 1.4 0 000-2.9z"/></svg>
+            <strong>Instagram</strong>
+            <span>@daimon_studio_</span>
+          </a>
+
+          <a class="red-card fb reveal" href="https://www.facebook.com/Daimonstudio/" target="_blank" rel="noopener">
+            <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M24 12.07C24 5.4 18.63 0 12 0S0 5.4 0 12.07C0 18.1 4.39 23.1 10.13 24v-8.44H7.08v-3.49h3.05V9.41c0-3.02 1.79-4.69 4.53-4.69 1.31 0 2.69.24 2.69.24v2.97h-1.51c-1.49 0-1.96.93-1.96 1.88v2.26h3.33l-.53 3.49h-2.8V24C19.61 23.1 24 18.1 24 12.07z"/></svg>
+            <strong>Facebook</strong>
+            <span>Daimon Studio</span>
+          </a>
+
+          <a class="red-card wa reveal" href="https://wa.me/527442965157" target="_blank" rel="noopener">
+            <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 21.8c-1.6 0-3.2-.4-4.6-1.3l-.3-.2-3.4.9.9-3.3-.2-.3A9.8 9.8 0 012.2 12c0-5.4 4.4-9.8 9.8-9.8 2.6 0 5.1 1 6.9 2.9a9.7 9.7 0 012.9 6.9c0 5.4-4.4 9.8-9.8 9.8zM20.5 3.5A11.8 11.8 0 0012 0 11.9 11.9 0 001.7 17.8L0 24l6.4-1.7A11.9 11.9 0 0012 23.8c6.6 0 11.9-5.3 11.9-11.9 0-3.2-1.2-6.2-3.4-8.4zM17.5 14.4c-.3-.1-1.7-.8-2-.9-.3-.1-.5-.1-.7.1-.2.3-.8.9-.9 1.1-.2.2-.3.2-.6.1-.3-.1-1.2-.4-2.3-1.4-.8-.8-1.4-1.7-1.6-2-.2-.3 0-.5.1-.6l.4-.5c.1-.1.2-.3.3-.5.1-.2 0-.4 0-.5-.1-.1-.7-1.6-.9-2.2-.2-.6-.5-.5-.7-.5h-.6c-.2 0-.5.1-.8.4-.3.3-1 1-1 2.4s1 2.8 1.2 3c.1.2 2 3.1 4.9 4.3.7.3 1.2.5 1.6.6.7.2 1.3.2 1.8.1.5-.1 1.7-.7 1.9-1.4.2-.7.2-1.2.2-1.4-.1-.1-.3-.2-.6-.3z"/></svg>
+            <strong>WhatsApp</strong>
+            <span>744 296 5157</span>
+          </a>
+
+          <button class="red-card ag reveal" type="button" data-abrir="modalCita">
+            <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M19 4h-1V2h-2v2H8V2H6v2H5a2 2 0 00-2 2v14a2 2 0 002 2h14a2 2 0 002-2V6a2 2 0 00-2-2zm0 16H5V10h14v10zM5 8V6h14v2H5z"/></svg>
+            <strong>Agendar cita</strong>
+            <span>Reserva tu horario</span>
+          </button>
+        </div>
+
+        <!-- Reseña -->
+        <div class="resena-card reveal">
+          <div class="estrellas" role="img" aria-label="5 estrellas">
+            <svg viewBox="0 0 24 24"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01z"/></svg>
+            <svg viewBox="0 0 24 24"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01z"/></svg>
+            <svg viewBox="0 0 24 24"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01z"/></svg>
+            <svg viewBox="0 0 24 24"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01z"/></svg>
+            <svg viewBox="0 0 24 24"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01z"/></svg>
+          </div>
+          <p>¿Te gustó tu corte? Cuéntanos tu experiencia en Google Maps.</p>
+          <a class="btn btn-fuego" href="https://search.google.com/local/writereview?placeid=ChIJryyrUQBZyoURt1PXRg-uS3I" target="_blank" rel="noopener">Escribir reseña</a>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== UBICACIÓN ===== -->
+    <section class="seccion" id="ubicacion">
+      <div class="seccion-banner" aria-hidden="true">
+        <img src="img/banner2.jpg" alt="">
+      </div>
+
+      <div class="contenedor">
+        <h2 class="titulo-sec reveal">Cómo <em>llegar</em></h2>
+        <p class="sub-sec reveal">Frente a Merza Mayoreo, por el Puerto de Acapulco.</p>
+
+        <div class="duo">
+          <div class="panel reveal">
+            <h3>Visítanos</h3>
+
+            <ul class="datos-lista">
+              <li>
+                <span class="info-ico">
+                  <svg viewBox="0 0 24 24"><path d="M20 10c0 6-8 12-8 12S4 16 4 10a8 8 0 0116 0z"/><circle cx="12" cy="10" r="3"/></svg>
+                </span>
+                <span>Simón Bolívar 106, Coloso Ruta Axtel, El Coloso, 39814 Acapulco de Juárez, Gro.</span>
+              </li>
+              <li>
+                <span class="info-ico">
+                  <svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="10"/><path d="M12 6v6l4 2"/></svg>
+                </span>
+                <span>Todos los días de 10:00 am a 8:00 pm</span>
+              </li>
+              <li>
+                <span class="info-ico">
+                  <svg viewBox="0 0 24 24"><path d="M22 16.92v3a2 2 0 01-2.18 2 19.79 19.79 0 01-8.63-3.07 19.5 19.5 0 01-6-6 19.79 19.79 0 01-3.07-8.67A2 2 0 014.11 2h3a2 2 0 012 1.72c.13.96.36 1.9.7 2.81a2 2 0 01-.45 2.11L8.09 9.91a16 16 0 006 6l1.27-1.27a2 2 0 012.11-.45c.91.34 1.85.57 2.81.7A2 2 0 0122 16.92z"/></svg>
+                </span>
+                <span>744 296 5157</span>
+              </li>
+            </ul>
+
+            <div class="acciones">
+              <a class="btn btn-neon" href="https://maps.app.goo.gl/8HCRSV6TFaznWqbx5" target="_blank" rel="noopener">Abrir en Maps</a>
+              <a class="btn btn-wa" href="https://wa.me/527442965157" target="_blank" rel="noopener">WhatsApp</a>
+            </div>
+          </div>
+
+          <iframe class="mapa reveal" title="Ubicación de Daimon Studio"
+            src="https://www.google.com/maps?q=16.8431382,-99.8127058&z=18&output=embed"
+            loading="lazy" referrerpolicy="no-referrer-when-downgrade" allowfullscreen></iframe>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- ===== FOOTER ===== -->
+  <footer>
+    <div class="contenedor">
+      <div class="f-logo">Daimon Studio</div>
+      <p>Barbería profesional · Acapulco, Guerrero</p>
+
+      <nav class="f-nav" aria-label="Pie de página">
+        <a href="#inicio">Inicio</a>
+        <a href="#servicios">Servicios</a>
+        <a href="#cortes">Cortes</a>
+        <a href="#transferencia">Transferencia</a>
+        <a href="#instalaciones">Instalaciones</a>
+        <a href="#redes">Redes</a>
+        <a href="#ubicacion">Ubicación</a>
+      </nav>
+
+      <div class="redes">
+        <a class="ig" href="https://www.instagram.com/daimon_studio_/" target="_blank" rel="noopener" aria-label="Instagram">
+          <svg viewBox="0 0 24 24"><path d="M12 2.2c3.2 0 3.6 0 4.8.1 3.3.1 4.8 1.7 4.9 4.9.1 1.3.1 1.6.1 4.8s0 3.6-.1 4.8c-.1 3.2-1.7 4.8-4.9 4.9-1.3.1-1.6.1-4.8.1s-3.6 0-4.8-.1c-3.3-.1-4.8-1.7-4.9-4.9C2.2 15.6 2.2 15.2 2.2 12s0-3.6.1-4.8C2.4 3.9 4 2.4 7.2 2.3 8.4 2.2 8.8 2.2 12 2.2zM12 5.8a6.2 6.2 0 100 12.4 6.2 6.2 0 000-12.4zM12 16a4 4 0 110-8 4 4 0 010 8zm6.4-11.8a1.4 1.4 0 100 2.9 1.4 1.4 0 000-2.9z"/></svg>
+        </a>
+        <a class="fb" href="https://www.facebook.com/Daimonstudio/" target="_blank" rel="noopener" aria-label="Facebook">
+          <svg viewBox="0 0 24 24"><path d="M24 12.07C24 5.4 18.63 0 12 0S0 5.4 0 12.07C0 18.1 4.39 23.1 10.13 24v-8.44H7.08v-3.49h3.05V9.41c0-3.02 1.79-4.69 4.53-4.69 1.31 0 2.69.24 2.69.24v2.97h-1.51c-1.49 0-1.96.93-1.96 1.88v2.26h3.33l-.53 3.49h-2.8V24C19.61 23.1 24 18.1 24 12.07z"/></svg>
+        </a>
+        <a class="wa" href="https://wa.me/527442965157" target="_blank" rel="noopener" aria-label="WhatsApp">
+          <svg viewBox="0 0 24 24"><path d="M12 21.8c-1.6 0-3.2-.4-4.6-1.3l-.3-.2-3.4.9.9-3.3-.2-.3A9.8 9.8 0 012.2 12c0-5.4 4.4-9.8 9.8-9.8 2.6 0 5.1 1 6.9 2.9a9.7 9.7 0 012.9 6.9c0 5.4-4.4 9.8-9.8 9.8zM20.5 3.5A11.8 11.8 0 0012 0 11.9 11.9 0 001.7 17.8L0 24l6.4-1.7A11.9 11.9 0 0012 23.8c6.6 0 11.9-5.3 11.9-11.9 0-3.2-1.2-6.2-3.4-8.4zM17.5 14.4c-.3-.1-1.7-.8-2-.9-.3-.1-.5-.1-.7.1-.2.3-.8.9-.9 1.1-.2.2-.3.2-.6.1-.3-.1-1.2-.4-2.3-1.4-.8-.8-1.4-1.7-1.6-2-.2-.3 0-.5.1-.6l.4-.5c.1-.1.2-.3.3-.5.1-.2 0-.4 0-.5-.1-.1-.7-1.6-.9-2.2-.2-.6-.5-.5-.7-.5h-.6c-.2 0-.5.1-.8.4-.3.3-1 1-1 2.4s1 2.8 1.2 3c.1.2 2 3.1 4.9 4.3.7.3 1.2.5 1.6.6.7.2 1.3.2 1.8.1.5-.1 1.7-.7 1.9-1.4.2-.7.2-1.2.2-1.4-.1-.1-.3-.2-.6-.3z"/></svg>
+        </a>
+      </div>
+
+      <p>© <span id="anio"></span> Daimon Studio. Todos los derechos reservados Xolo Tech.</p>
+    </div>
+  </footer>
+
+  <!-- ===== BOTÓN FLOTANTE WHATSAPP ===== -->
+  <a class="wa-float" href="https://wa.me/527442965157" target="_blank" rel="noopener" aria-label="Escribir por WhatsApp">
+    <svg viewBox="0 0 24 24"><path d="M12 21.8c-1.6 0-3.2-.4-4.6-1.3l-.3-.2-3.4.9.9-3.3-.2-.3A9.8 9.8 0 012.2 12c0-5.4 4.4-9.8 9.8-9.8 2.6 0 5.1 1 6.9 2.9a9.7 9.7 0 012.9 6.9c0 5.4-4.4 9.8-9.8 9.8zM20.5 3.5A11.8 11.8 0 0012 0 11.9 11.9 0 001.7 17.8L0 24l6.4-1.7A11.9 11.9 0 0012 23.8c6.6 0 11.9-5.3 11.9-11.9 0-3.2-1.2-6.2-3.4-8.4zM17.5 14.4c-.3-.1-1.7-.8-2-.9-.3-.1-.5-.1-.7.1-.2.3-.8.9-.9 1.1-.2.2-.3.2-.6.1-.3-.1-1.2-.4-2.3-1.4-.8-.8-1.4-1.7-1.6-2-.2-.3 0-.5.1-.6l.4-.5c.1-.1.2-.3.3-.5.1-.2 0-.4 0-.5-.1-.1-.7-1.6-.9-2.2-.2-.6-.5-.5-.7-.5h-.6c-.2 0-.5.1-.8.4-.3.3-1 1-1 2.4s1 2.8 1.2 3c.1.2 2 3.1 4.9 4.3.7.3 1.2.5 1.6.6.7.2 1.3.2 1.8.1.5-.1 1.7-.7 1.9-1.4.2-.7.2-1.2.2-1.4-.1-.1-.3-.2-.6-.3z"/></svg>
+  </a>
+
+  <!-- ===== VISOR DE FOTOS ===== -->
+  <div class="lightbox" id="lightbox" role="dialog" aria-modal="true" aria-label="Foto ampliada">
+    <button class="lb-cerrar" type="button" data-lb-cerrar aria-label="Cerrar">
+      <svg viewBox="0 0 24 24"><path d="M18 6L6 18M6 6l12 12"/></svg>
+    </button>
+
+    <button class="lb-nav lb-prev" type="button" id="lbPrev" aria-label="Foto anterior">
+      <svg viewBox="0 0 24 24"><path d="M15 18l-6-6 6-6"/></svg>
+    </button>
+
+    <figure class="lb-fig">
+      <img id="lbImg" src="" alt="">
+      <figcaption id="lbCap"></figcaption>
+    </figure>
+
+    <button class="lb-nav lb-next" type="button" id="lbNext" aria-label="Foto siguiente">
+      <svg viewBox="0 0 24 24"><path d="M9 18l6-6-6-6"/></svg>
+    </button>
+  </div>
+
+  <!-- ===== MODAL 1: FORMULARIO DE CITA ===== -->
+  <div class="modal" id="modalCita" role="dialog" aria-modal="true" aria-labelledby="tCita">
+    <div class="modal-caja">
+      <button class="cerrar" type="button" data-cerrar aria-label="Cerrar">
+        <svg viewBox="0 0 24 24"><path d="M18 6L6 18M6 6l12 12"/></svg>
+      </button>
+      <h3 id="tCita">Agenda tu cita</h3>
+      <p class="sub">Elige tu servicio, fecha y horario. Atendemos de 10:00 am a 8:00 pm.</p>
+
+      <form id="formCita" novalidate>
+        <div class="campo">
+          <label for="nombre">Nombre completo</label>
+          <input type="text" id="nombre" name="nombre" placeholder="Ej. Juan Pérez López" autocomplete="name" required>
+        </div>
+
+        <div class="campo">
+          <label for="servicio">Servicio</label>
+          <select id="servicio" name="servicio" required>
+            <option value="">Selecciona un servicio</option>
+            <option value="Afeitado" data-precio="150">Afeitado — $150 MXN</option>
+            <option value="Corte" data-precio="200">Corte — $200 MXN</option>
+            <option value="Tratamientos" data-precio="250">Tratamientos — $250 MXN</option>
+            <option value="Servicio VIP" data-precio="300">Servicio VIP — $300 MXN</option>
+          </select>
+        </div>
+
+        <div class="campo">
+          <label for="fecha">Fecha</label>
+          <input type="date" id="fecha" name="fecha" required>
+        </div>
+        <div class="campo">
+          <label for="hora">Hora</label>
+          <select id="hora" name="hora" required>
+            <option value="">Selecciona una hora</option>
+          </select>
+        </div>
+
+        <div class="error" id="errorCita" role="alert"></div>
+        <button class="btn btn-fuego btn-full" type="submit">Continuar</button>
+      </form>
+    </div>
+  </div>
+
+  <!-- ===== MODAL 2: CONFIRMAR ESPACIO (antes de transferir) ===== -->
+  <div class="modal" id="modalAviso" role="dialog" aria-modal="true" aria-labelledby="tAviso">
+    <div class="modal-caja">
+      <button class="cerrar" type="button" data-cerrar aria-label="Cerrar">
+        <svg viewBox="0 0 24 24"><path d="M18 6L6 18M6 6l12 12"/></svg>
+      </button>
+      <h3 id="tAviso">Confirma tu espacio</h3>
+      <p class="alerta">Recuerda que tu <strong>fecha y hora pueden estar apartadas</strong>. Envía el mensaje por WhatsApp para confirmar que el espacio está disponible <strong>antes de transferir</strong>.</p>
+
+      <div class="resumen" id="resumenCita"></div>
+
+      <p class="alerta">Al volver, te llevaremos a la sección de <strong>Transferencia</strong> para que copies los datos y pagues el 50%.</p>
+
+      <button class="btn btn-wa btn-full" type="button" id="btnConfirmarEspacio">Enviar mensaje por WhatsApp</button>
+      <button class="btn btn-ghost btn-full" type="button" id="btnVolver">Volver</button>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
