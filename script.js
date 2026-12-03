@@ -8,7 +8,7 @@ const CONFIG = {
   banco: "NOMBRE DEL BANCO",
   cuenta: "0000 0000 0000 0000",
   titular: "NOMBRE DEL TITULAR",
-  concepto: "Cita Daimon Studio",
+  concepto: "Daimon",
   carrusel_segundos: 5        // cambio automático de fotos en instalaciones
 };
 
