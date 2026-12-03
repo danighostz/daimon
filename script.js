@@ -5,9 +5,9 @@ const CONFIG = {
   whatsapp: "527442965157",   // 52 = México + tu número
   hora_inicio: 10,            // 10:00 am
   hora_fin: 20,               // 8:00 pm (última hora disponible)
-  banco: "NOMBRE DEL BANCO",
-  cuenta: "0000 0000 0000 0000",
-  titular: "NOMBRE DEL TITULAR",
+  banco: "Banco Azteca",
+  cuenta: "5987 6543 2109",
+  titular: "Daimon Studio",
   concepto: "Daimon",
   carrusel_segundos: 5        // cambio automático de fotos en instalaciones
 };
