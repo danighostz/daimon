@@ -2,29 +2,40 @@
    CONFIGURACIÓN (edita aquí tus datos)
 ============================================================ */
 const CONFIG = {
-  whatsapp: "527442965157",   // 52 = México + tu número
-  hora_inicio: 10,            // 10:00 am
-  hora_fin: 20,               // 8:00 pm (última hora disponible)
-  banco: "Banco Azteca",
-  cuenta: "5987 6543 2109",
-  titular: "Daimon Studio",
-  concepto: "Daimon",
-  carrusel_segundos: 5        // cambio automático de fotos en instalaciones
+  whatsapp: "5217444731944",   // 52 = México + tu número
+  hora_inicio: 10,             // 10:00 am
+  hora_fin: 19,                // 7:30 pm (última hora disponible)
+  concepto: "Chaka's Style",
+  carrusel_segundos: 5,        // cambio automático de fotos en instalaciones
+  bancos: {
+    Progreso: {
+      banco: "Banamex",
+      cuenta: "002261702458336694",
+      titular: "Gabriel Rodriguez"
+    },
+    Calzada: {
+      banco: "BBVA",
+      cuenta: "01226102951746782",
+      titular: "Gabriel Rodriguez"
+    }
+  }
 };
 
 /* Servicios (de menor a mayor precio). Deben coincidir con el <select id="servicio"> */
 const SERVICIOS = {
-  "Afeitado": 150,
-  "Corte": 200,
-  "Tratamientos": 250,
-  "Servicio VIP": 300
+  "Escolar": 150,
+  "Todo tipo de cortes": 180,
+  "Corte + Barba": 250,
+  "Barba": 130,
+  "Cejas": 30,
+  "Citas": 200
 };
 
 /* Ancho a partir del cual se muestra la barra completa (debe coincidir con el CSS) */
 const ANCHO_MENU = 1080;
 
 /* Clave para recordar la cita si el navegador recarga la página al volver de WhatsApp */
-const CLAVE_CITA = "daimon_cita";
+const CLAVE_CITA = "chakas_cita";
 
 /* ============================================================
    UTILIDADES
@@ -42,6 +53,7 @@ const form = $("formCita");
 const errorCita = $("errorCita");
 const selHora = $("hora");
 const selServicio = $("servicio");
+const selSucursal = $("sucursal");
 const inpFecha = $("fecha");
 
 let cita = null;
@@ -244,7 +256,7 @@ document.querySelectorAll(".f-nav a[href^='#']").forEach((a) =>
 alScroll();
 
 /* ============================================================
-   HORARIOS: de 10am a 8pm, cada 1 hora
+   HORARIOS: de 10am a 7:30pm, cada 1 hora
    (si eligen hoy, se ocultan las horas que ya pasaron)
 ============================================================ */
 function cargarHoras() {
@@ -314,18 +326,36 @@ document.querySelectorAll(".modal").forEach((m) =>
    del cliente cuando ya agendó.
 ============================================================ */
 function pintarDatosTransferencia() {
-  $("dBanco").textContent = CONFIG.banco;
-  $("dCuenta").textContent = CONFIG.cuenta;
-  $("dTitular").textContent = CONFIG.titular;
-  $("dConcepto").textContent = cita
+  const P = CONFIG.bancos.Progreso;
+  const C = CONFIG.bancos.Calzada;
+
+  $("dBancoP").textContent = P.banco;
+  $("dCuentaP").textContent = P.cuenta;
+  $("dTitularP").textContent = P.titular;
+
+  $("dBancoC").textContent = C.banco;
+  $("dCuentaC").textContent = C.cuenta;
+  $("dTitularC").textContent = C.titular;
+
+  const concepto = cita
     ? CONFIG.concepto + " - " + cita.nombre
     : CONFIG.concepto;
+
+  const conceptoP = $("dConceptoP");
+  if (conceptoP) conceptoP.textContent = concepto;
+
+  const conceptoC = $("dConceptoC");
+  if (conceptoC) conceptoC.textContent = concepto;
+
+  const conceptoUnico = $("dConcepto");
+  if (conceptoUnico) conceptoUnico.textContent = concepto;
 }
 
 function htmlResumen() {
   return (
     "<div><b>Nombre:</b> " + escapar(cita.nombre) + "</div>" +
     "<div><b>Servicio:</b> " + escapar(cita.servicio) + " (" + dinero(cita.precio) + ")</div>" +
+    "<div><b>Sucursal:</b> " + escapar(cita.sucursal) + "</div>" +
     "<div><b>Fecha:</b> " + fechaBonita(cita.fecha) + "</div>" +
     "<div><b>Hora:</b> " + escapar(cita.hora) + "</div>" +
     "<div><b>A transferir (50%):</b> " + dinero(cita.anticipo) + "</div>"
@@ -365,7 +395,7 @@ function cargarCitaGuardada() {
     const t = sessionStorage.getItem(CLAVE_CITA);
     if (!t) return null;
     const c = JSON.parse(t);
-    if (c && c.nombre && c.servicio in SERVICIOS && c.fecha && c.hora) return c;
+    if (c && c.nombre && c.servicio in SERVICIOS && c.sucursal && c.fecha && c.hora) return c;
   } catch (e) {}
   return null;
 }
@@ -390,6 +420,7 @@ form.addEventListener("submit", (e) => {
 
   const nombre = $("nombre").value.trim().replace(/\s+/g, " ");
   const servicio = selServicio.value;
+  const sucursal = selSucursal ? selSucursal.value : "";
   const fecha = inpFecha.value;
   const hora = selHora.value;
 
@@ -401,6 +432,10 @@ form.addEventListener("submit", (e) => {
     errorCita.textContent = "Selecciona el servicio que quieres.";
     return;
   }
+  if (!sucursal || !(sucursal in CONFIG.bancos)) {
+    errorCita.textContent = "Selecciona la sucursal.";
+    return;
+  }
   if (!fecha) {
     errorCita.textContent = "Elige la fecha de tu cita.";
     return;
@@ -410,7 +445,7 @@ form.addEventListener("submit", (e) => {
     return;
   }
   if (!hora) {
-    errorCita.textContent = "Elige una hora entre 10:00 am y 8:00 pm.";
+    errorCita.textContent = "Elige una hora entre 10:00 am y 7:30 pm.";
     return;
   }
 
@@ -418,7 +453,7 @@ form.addEventListener("submit", (e) => {
   const anticipo = precio / 2;
 
   try {
-    cita = { nombre, servicio, precio, anticipo, fecha, hora };
+    cita = { nombre, servicio, precio, anticipo, sucursal, fecha, hora };
     guardarCita();
     pintarCita();
     cerrar(modalCita);
@@ -440,10 +475,11 @@ $("btnConfirmarEspacio").addEventListener("click", () => {
   if (!cita) return;
 
   const mensaje =
-    "*Consulta de disponibilidad - Daimon Studio*\n\n" +
+    "*Consulta de disponibilidad - Chaka's Style*\n\n" +
     "Hola, quiero agendar una cita. ¿Tienen disponible este espacio?\n\n" +
     "*Nombre:* " + cita.nombre + "\n" +
     "*Servicio:* " + cita.servicio + " (" + dinero(cita.precio) + ")\n" +
+    "*Sucursal:* " + cita.sucursal + "\n" +
     "*Fecha:* " + fechaBonita(cita.fecha) + "\n" +
     "*Hora:* " + cita.hora + "\n\n" +
     "Quedo atento a su confirmación antes de realizar la transferencia del 50%.";
@@ -468,9 +504,10 @@ $("btnYaTransferi").addEventListener("click", () => {
   }
 
   const mensaje =
-    "*Comprobante de transferencia - Daimon Studio*\n\n" +
+    "*Comprobante de transferencia - Chaka's Style*\n\n" +
     "*Nombre:* " + cita.nombre + "\n" +
     "*Servicio:* " + cita.servicio + " (" + dinero(cita.precio) + ")\n" +
+    "*Sucursal:* " + cita.sucursal + "\n" +
     "*Fecha:* " + fechaBonita(cita.fecha) + "\n" +
     "*Hora:* " + cita.hora + "\n" +
     "*Anticipo (50%):* " + dinero(cita.anticipo) + "\n\n" +
